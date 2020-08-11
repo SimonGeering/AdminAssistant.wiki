@@ -1,5 +1,3 @@
-# Notes on CLI usage
-
 Assume starting from src folder.
 
 ## Entity framework CLI commands
