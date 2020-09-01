@@ -1,3 +1,29 @@
+
+Issue task template 
+``` text
+### Tasks
+
+**Client Side** 
+- [ ] UX Design
+- [ ] Blazor UI Prototype
+- [ ] WPF UI Prototype
+- [ ] Acceptance Test
+- [ ] Blazor UI implementation
+- [ ] WPF UI implementation
+- [ ] UI View Model & Unit Test
+- [ ] UI Service & Unit Test
+- [ ] REST API client, TypeMapping & UnitTest
+
+**Server Side**
+- [ ] REST API Integration Test
+- [x] REST API Controler, TypeMapping & Unit Test inc 
+- [ ] Domain MediatR Query & Unit Test
+- [ ] Domain Validator & Unit Test
+- [ ] DAL Repository, Specification & Unit Test
+- [ ] DAL EF Schema Definition, TypeMapping
+```
+
+
 TODO: Turn into issues
 
 - [ ] Security Auth by roles
