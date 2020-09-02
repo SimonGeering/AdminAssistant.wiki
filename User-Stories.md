@@ -1,8 +1,11 @@
-# Accounts Module
 
-## Manage Bank Accounts
+***
 
-### [#76 Get Bank Account Types](https://github.com/SimonGeering/AdminAssistant/issues/76)
+## Accounts Module
+
+### Support multiple types of Bank Account
+
+- [ ] [#76 Get Bank Account Types](https://github.com/SimonGeering/AdminAssistant/issues/76)
 
 ``` Gherkin
 Feature: Pick a Bank Account Type
@@ -13,11 +16,11 @@ Feature: Pick a Bank Account Type
 
 ***
 
-# Core Module
+## Core Module
 
-## Utilise multiple currencies
+### Support multiple currencies
 
-### [#133 Get Currency List](https://github.com/SimonGeering/AdminAssistant/issues/133)
+- [ ] [#133 Get Currency List](https://github.com/SimonGeering/AdminAssistant/issues/133)
 
 ``` Gherkin
 Feature: Pick a currency
