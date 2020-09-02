@@ -1,5 +1,8 @@
 - [[Application Architecture|Application-Architecture]]
-- [[User Stories|User-Stories]]
+- Accounts Module
+  - [[User Stories|User-Stories:-Accounts-Module]]
+- Core Module
+  - [[User Stories|User-Stories:-Core-Module]]
 - [[UX - Screen Designs|UX-Screen-Designs]]
 - [[Database Schema|Database-Schema]]
 - [[CLI Tools|CLI-Tools]]
