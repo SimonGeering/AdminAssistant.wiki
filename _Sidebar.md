@@ -1,5 +1,11 @@
 - [[Architecture|Application-Architecture]]
-- Modules
+  - Component Diagram
+- Misc Notes
+  - [[CLI Tools|CLI-Tools]]
+
+***
+
+- Individual Modules
   - Dashboard
     - User Stories
     - UX - Screen Mockups
@@ -52,8 +58,6 @@
     - User Stories
     - UX - Screen Mockups
     - Database Schema
-- Misc Notes
-  - [[CLI Tools|CLI-Tools]]
 
 ***
 
