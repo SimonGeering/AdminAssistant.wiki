@@ -1,5 +1,5 @@
 - [[Application Architecture|Application-Architecture]]
-- [User Stories](./User-Stories.md)
-- [UX - Screen Designs](./UX-Screen-Designs.md)
-- [Database Schema](./Database-Schema.md)
-- [CLI Tools](./CLI-Tools.md)
+- [[User Stories|User-Stories]]
+- [[UX - Screen Designs|UX-Screen-Designs]]
+- [[Database Schema|Database-Schema]]
+- [[CLI Tools|CLI-Tools]]
