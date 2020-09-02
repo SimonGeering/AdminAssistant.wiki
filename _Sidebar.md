@@ -1,4 +1,4 @@
-- [Application Architecture][./Application-Architecture.md]
+- [[Application Architecture|Application-Architecture]]
 - [User Stories](./User-Stories.md)
 - [UX - Screen Designs](./UX-Screen-Designs.md)
 - [Database Schema](./Database-Schema.md)
