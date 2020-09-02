@@ -1,19 +1,38 @@
-Sample User Story
+# Accounts Module
+
+## Manage Bank Accounts
+
+### [#76 Get Bank Account Types](https://github.com/SimonGeering/AdminAssistant/issues/76)
 
 ``` Gherkin
-Feature: Guess the word
-
-  # The first example has two steps
-  Scenario: Maker starts a game
-    When the Maker starts a game
-    Then the Maker waits for a Breaker to join
-
-  # The second example has three steps
-  Scenario: Breaker joins a game
-    Given the Maker has started a game with the word "silky"
-    When the Breaker joins the Maker's game
-    Then the Breaker must guess a word with 5 characters
+Feature: Pick a Bank Account Type
+# As a User
+# I want to pick a bank account type from a list of available supported bank account types.
+# So that as I work with the bank account it behaves as I would expect.
 ```
+
+***
+
+# Core Module
+
+## Utilise multiple currencies
+
+### [#133 Get Currency List](https://github.com/SimonGeering/AdminAssistant/issues/133)
+
+``` Gherkin
+Feature: Pick a currency
+# As a User
+# I want to pick a currency from a list of available supported currencies
+# So I can work with more than one currency
+```
+
+***
+WIP Samples and other junk below here
+***
+
+Sample User Story
+
+
 
 Issue task template 
 ``` text
