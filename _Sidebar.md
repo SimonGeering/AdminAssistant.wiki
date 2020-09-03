@@ -18,7 +18,7 @@
   [[Calendar|Modules:-Calendar]] [TODO]  
   [[Contacts|Modules:-Contacts]] [TODO]  
   [[Tasks|Modules:-Tasks]] [TODO]  
-  [[Documents|Modules:-Documents]] [WIP]  
+  [[Documents|Modules:-Documents]] [TODO]  
   [[Reports|Modules:-Reports]] [TODO]  
   [[Core|Modules:-Core]] [WIP]  
   [[Admin|Modules:-Admin]] [TODO]  
