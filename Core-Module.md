@@ -1,4 +1,6 @@
-## Core Module
+# Core Module
+
+## User Stories
 
 ### Support multiple currencies
 
@@ -11,13 +13,17 @@ Feature: Pick a currency
 # So I can work with more than one currency
 ```
 
+## Other Associated Issues
+
+TBD
+
+## UX - Screen Mockups
+
+## Database Schema
+
 ***
 WIP Samples and other junk below here
 ***
-
-Sample User Story
-
-
 
 Issue task template 
 ``` text
