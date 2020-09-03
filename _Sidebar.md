@@ -9,7 +9,7 @@
 **Individual Modules**  
   [[Dashboard|Modules:-Dashboard]] [TODO]  
   [[Accounts|Modules:-Accounts]] [WIP]  
-  [[Asset Register|Modules:-Asset-Register]]  
+  [[Asset Register|Modules:-Asset-Register]] [TODO]  
   [[Budget|Modules:-Budget]] [TODO]  
   [[Mail|Modules:-Mail]] [TODO]  
   [[Calendar|Modules:-Calendar]] [TODO]  
