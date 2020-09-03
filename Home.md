@@ -44,17 +44,17 @@ Each page includes:
 
 | Status | Individual Modules | Description |
 | ------ | ------------------ | ----------- |
-| TODO   | [Dashboard](https://github.com/SimonGeering/AdminAssistant/wiki/Modules%3A-Dashboard) | A BI dashboard that provides an overview of the system and links to more detailed reports |
-| WIP    | [Accounts]() | Management of personal or small business bank accounts. |  
-| TODO   | [Asset Register]() | (TODO: Add Description) |
-| TODO   | [Budget]() | (TODO: Add Description) |
-| TODO   | [Mail]() | (TODO: Add Description) |
-| TODO   | [Calendar]() | (TODO: Add Description) |
-| TODO   | [Contacts]() | (TODO: Add Description) |
-| TODO   | [Tasks]() | (TODO: Add Description) |
-| TODO   | [Documents]() | (TODO: Add Description) |
-| TODO   | [Reports]() | (TODO: Add Description) |
-| WIP    | [Core]() | Helper module used by all other modules. |
+| TODO   | [Dashboard](https://github.com/SimonGeering/AdminAssistant/wiki/Dashboard-Module) | A BI dashboard that provides an overview of the system and links to more detailed reports |
+| WIP    | [Accounts](https://github.com/SimonGeering/AdminAssistant/wiki/Accounts-Module) | Management of personal or small business bank accounts. |  
+| TODO   | [Asset Register](https://github.com/SimonGeering/AdminAssistant/wiki/Asset-Register-Module) | (TODO: Add Description) |
+| TODO   | [Budget](https://github.com/SimonGeering/AdminAssistant/wiki/Budget-Module) | (TODO: Add Description) |
+| TODO   | [Mail](https://github.com/SimonGeering/AdminAssistant/wiki/Mail-Module) | (TODO: Add Description) |
+| TODO   | [Calendar](https://github.com/SimonGeering/AdminAssistant/wiki/Calendar-Module) | (TODO: Add Description) |
+| TODO   | [Contacts](https://github.com/SimonGeering/AdminAssistant/wiki/Contacts-Module) | (TODO: Add Description) |
+| TODO   | [Tasks](https://github.com/SimonGeering/AdminAssistant/wiki/Tasks-Module) | (TODO: Add Description) |
+| TODO   | [Documents](https://github.com/SimonGeering/AdminAssistant/wiki/Documents-Module) | (TODO: Add Description) |
+| TODO   | [Reports](https://github.com/SimonGeering/AdminAssistant/wiki/Reports-Module) | (TODO: Add Description) |
+| WIP    | [Core](https://github.com/SimonGeering/AdminAssistant/wiki/Core-Module) | Helper module used by all other modules. |
 
 ### Misc Notes
 
