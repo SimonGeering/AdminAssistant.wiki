@@ -1,7 +1,7 @@
 **[Home](https://github.com/SimonGeering/AdminAssistant/wiki)**  
 
 **Architecture**  
-  [[Component Diagram|Component-Diagram]] [TODO]  
+  [[Component Diagram|Component-Diagram]]  
   [[Deployment Diagram|Deployment-Diagram]] [TODO]  
 
 ***
