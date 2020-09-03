@@ -1,4 +1,4 @@
-[Home](https://github.com/SimonGeering/AdminAssistant/wiki)
+[Home](https://github.com/SimonGeering/AdminAssistant/wiki)  
 Architecture
   - [[(TODO) Component Diagram|Architecture:-Component-Diagram]]
   - [[(TODO) Deployment Diagram|Architecture:-Deployment-Diagram]]
