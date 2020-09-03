@@ -13,11 +13,15 @@ Feature: Pick a currency
 
 ## Other Associated Issues
 
-TBD
+None.
 
 ## UX - Screen Mockups
 
+TODO
+
 ## Database Schema
+
+TODO
 
 ***
 WIP Samples and other junk below here
