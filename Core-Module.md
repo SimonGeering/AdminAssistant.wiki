@@ -1,4 +1,4 @@
-| [Issues](https://github.com/SimonGeering/AdminAssistant/milestone/12) | [Project Plan](https://github.com/SimonGeering/AdminAssistant/projects/4) | 
+| [Issues](https://github.com/SimonGeering/AdminAssistant/milestone/14) | [Project Plan](https://github.com/SimonGeering/AdminAssistant/projects/1) | 
 
 1. [Overview](#overview)(TODO)  
   1.1 [Use Case Diagram](#Use-Case-Diagram)(TODO)  
