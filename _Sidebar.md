@@ -4,9 +4,6 @@
   [[Component Diagram|Architecture:-Component-Diagram]] [TODO]  
   [[Deployment Diagram|Architecture:-Deployment-Diagram]] [TODO]  
 
-**Misc Notes**  
-    [[CLI Tools|Misc:-CLI-Tools]] [WIP]  
-
 ***
 
 **Individual Modules**  
@@ -22,3 +19,8 @@
   [[Reports|Modules:-Reports]] [TODO]  
   [[Core|Modules:-Core]] [WIP]  
   [[Admin|Modules:-Admin]] [TODO]  
+
+***
+
+**Misc Notes**  
+    [[CLI Tools|Misc:-CLI-Tools]] [WIP]  
