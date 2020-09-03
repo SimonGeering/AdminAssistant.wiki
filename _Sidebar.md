@@ -7,6 +7,8 @@
 **Misc Notes**  
     [[CLI Tools|CLI-Tools]] [WIP]  
 
+***
+
 **Individual Modules**  
   [[Dashboard|Modules:-Dashboard]] [TODO]  
   [[Accounts|Modules:-Accounts]] [WIP]  
