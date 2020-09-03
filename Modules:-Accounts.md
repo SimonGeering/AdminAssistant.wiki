@@ -17,4 +17,8 @@ TBD
 
 ## UX - Screen Mockups
 
+### Edit Bank Account Dialog
+
+![Sketch mock-up of the bank account edit dialog](./images/edit_bank_account_dialog.png)
+
 ## Database Schema
