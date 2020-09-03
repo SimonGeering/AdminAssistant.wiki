@@ -1,5 +1,3 @@
-# Core Module
-
 ## User Stories
 
 ### Support multiple currencies
