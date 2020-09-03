@@ -2,7 +2,7 @@
 
 TODO
 
-## A note on technologies used
+### A note on technologies used
 
 Note that the intent of the project is to show a range of technologies. As such, while the architecture is realistic there may be an excessive number of project types in use in order to highlight a number of possible approaches. 
 
