@@ -18,7 +18,6 @@
   [[Documents|Documents-Module]] [TODO]  
   [[Reports|Reports-Module]] [TODO]  
   [[Core|Core-Module]] [WIP]  
-  [[Admin|Admin-Module]] [TODO]  
 
 ***
 
