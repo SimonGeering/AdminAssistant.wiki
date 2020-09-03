@@ -5,7 +5,7 @@
   [[Deployment Diagram|Architecture:-Deployment-Diagram]] [TODO]  
 
 **Misc Notes**  
-    [[CLI Tools|CLI-Tools]] [WIP]  
+    [[CLI Tools|Misc:-CLI-Tools]] [WIP]  
 
 ***
 
