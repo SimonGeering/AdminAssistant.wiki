@@ -1,3 +1,7 @@
+# CLI Tools
+
+Notes on the use of various CLI tools utilised by the project.
+
 Assume starting from src folder.
 
 ## Entity framework CLI commands
