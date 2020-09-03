@@ -46,16 +46,16 @@ Each page includes:
 | ------ | ------------------ | ----------- |
 | TODO   | [Dashboard](https://github.com/SimonGeering/AdminAssistant/wiki/Modules%3A-Dashboard) | A BI dashboard that provides an overview of the system and links to more detailed reports |
 | WIP    | [Accounts]() | Management of personal or small business bank accounts. |  
-| TODO   | [Asset Register]() |  |
-| TODO   | [Budget]() |  |
-| TODO   | [Mail]() |  |
-| TODO   | [Calendar]() |  |
-| TODO   | [Contacts]() |  |
-| TODO   | [Tasks]() |  |
-| TODO   | [Documents]() |  |
-| TODO   | [Reports]() |  |
-| WIP    | [Core]() |  |
-| TODO   | [Admin]() |  |
+| TODO   | [Asset Register]() | (TODO: Add Description) |
+| TODO   | [Budget]() | (TODO: Add Description) |
+| TODO   | [Mail]() | (TODO: Add Description) |
+| TODO   | [Calendar]() | (TODO: Add Description) |
+| TODO   | [Contacts]() | (TODO: Add Description) |
+| TODO   | [Tasks]() | (TODO: Add Description) |
+| TODO   | [Documents]() | (TODO: Add Description) |
+| TODO   | [Reports]() | (TODO: Add Description) |
+| WIP    | [Core]() | Helper module used by all other modules. |
+| TODO   | [Admin]() | Admin screens for maintenance of lookup date and system setup / configuration. |
 
 ### Misc Notes
 
