@@ -1,8 +1,8 @@
 **[Home](https://github.com/SimonGeering/AdminAssistant/wiki)**  
+
 **Architecture**  
   [[Component Diagram|Architecture:-Component-Diagram]] [TODO]  
   [[Deployment Diagram|Architecture:-Deployment-Diagram]] [TODO]  
-
 **Misc Notes**  
     [[CLI Tools|CLI-Tools]] [WIP]  
 
