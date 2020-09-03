@@ -1,4 +1,4 @@
-- Application Architecture
+- Architecture
   - [[Component Diagram|Architecture:-Component-Diagram]]
   - [[Deployment Diagram|Architecture:-Deployment-Diagram]]
 
