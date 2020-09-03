@@ -1,22 +1,22 @@
 - Architecture
-  - [[Component Diagram|Architecture:-Component-Diagram]]
-  - [[Deployment Diagram|Architecture:-Deployment-Diagram]]
+  - [[(TODO) Component Diagram|Architecture:-Component-Diagram]]
+  - [[(TODO) Deployment Diagram|Architecture:-Deployment-Diagram]]
 
 - Misc Notes
-  - [[CLI Tools|CLI-Tools]]
+  - [[(WIP) CLI Tools|CLI-Tools]]
 
 ***
 
 - Individual Modules
-  - [[Dashboard|Modules:-Dashboard]]
-  - [[Accounts|Modules:-Accounts]]
-  - [[Asset Register|Modules:-Asset-Register]]
-  - [[Budget|Modules:-Budget]]
-  - [[Mail|Modules:-Mail]]
-  - [[Calendar|Modules:-Calendar]]
-  - [[Contacts|Modules:-Contacts]]
-  - [[Tasks|Modules:-Tasks]]
-  - [[Documents|Modules:-Documents]]
-  - [[Reports|Modules:-Reports]]
-  - [[Core|Modules:-Core]]
-  - [[Admin|Modules:-Admin]]
+  - [[(TODO) Dashboard|Modules:-Dashboard]]
+  - [[(WIP) Accounts|Modules:-Accounts]]
+  - [[(TODO) Asset Register|Modules:-Asset-Register]]
+  - [[(TODO) Budget|Modules:-Budget]]
+  - [[(TODO) Mail|Modules:-Mail]]
+  - [[(TODO) Calendar|Modules:-Calendar]]
+  - [[(TODO) Contacts|Modules:-Contacts]]
+  - [[(TODO) Tasks|Modules:-Tasks]]
+  - [[(WIP) Documents|Modules:-Documents]]
+  - [[(TODO) Reports|Modules:-Reports]]
+  - [[(WIP) Core|Modules:-Core]]
+  - [[(TODO) Admin|Modules:-Admin]]
