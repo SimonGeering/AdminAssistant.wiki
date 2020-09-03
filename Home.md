@@ -55,7 +55,6 @@ Each page includes:
 | TODO   | [Documents]() | (TODO: Add Description) |
 | TODO   | [Reports]() | (TODO: Add Description) |
 | WIP    | [Core]() | Helper module used by all other modules. |
-| TODO   | [Admin]() | Admin screens for maintenance of lookup date and system setup / configuration. |
 
 ### Misc Notes
 
