@@ -1,5 +1,7 @@
-- [[Architecture|Application-Architecture]]
-  - Component Diagram
+- Application Architecture
+  - [[Component Diagram|Architecture:-Component-Diagram]]
+  - [[Deployment Diagram|Architecture:-Deployment-Diagram]]
+
 - Misc Notes
   - [[CLI Tools|CLI-Tools]]
 
