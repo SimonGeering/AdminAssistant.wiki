@@ -1,8 +1,26 @@
-## User Stories
+| [Issues](https://github.com/SimonGeering/AdminAssistant/milestone/2) | [Project Plan](https://github.com/SimonGeering/AdminAssistant/projects/2) | 
 
-### Support multiple types of Bank Account
+1. [Overview](#overview)(TODO)  
+  1.1 [Use Case Diagram](#Use-Case-Diagram)(TODO)  
+2. [User Stories](#User-Stories)(TODO)  
+3. [UI Design](#UI-Design)(TODO)  
+  3.1 [Screen Mockups](#Screen-Mockups)(TODO)  
+4. [Database Schema](#Database-Schema)(TODO)  
+4.1 [Overview: Entity Relationship Diagram](#Entity-Relationship-Diagram)(TODO)  
+4.2 [Detailed: Entity Relationship Model](#Entity-Relationship-Model)(TODO)  
 
-- [x] [#76 Get Bank Account Types](https://github.com/SimonGeering/AdminAssistant/issues/76)
+***
+
+# Overview
+TODO
+
+## Use Case Diagram
+TODO
+
+# User Stories
+- [x] [Pick a Bank Account Type](#Pick-a-Bank-Account-Type) - See [Issue #76](https://github.com/SimonGeering/AdminAssistant/issues/76)
+
+### Pick a Bank Account Type
 
 ``` Gherkin
 Feature: Pick a Bank Account Type
@@ -11,14 +29,18 @@ Feature: Pick a Bank Account Type
 # So that as I work with the bank account it behaves as I would expect.
 ```
 
-## Other Associated Issues
+# UI Design
+a - [Example Screen Name](#Example-Screen-Name)
 
-TBD
+## Screen Mockups
 
-## UX - Screen Mockups
+### Example Screen Name
+TODO
 
-### Edit Bank Account Dialog
+# Database Schema
 
-![Sketch mock-up of the bank account edit dialog](./images/edit_bank_account_dialog.png)
+## Entity Relationship Diagram
+TODO
 
-## Database Schema
+## Entity Relationship Model
+TODO
