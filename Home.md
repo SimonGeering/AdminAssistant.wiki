@@ -24,8 +24,8 @@ Details the various aspects of the application architecture.
 
 | Status | Wiki Page Link |  Description |
 | ------ | ------------ | ----------- |
-| V1.0.0 | [Component Diagram](https://github.com/SimonGeering/AdminAssistant/wiki/Architecture%3A-Component-Diagram) | UML Component Diagram - Showing assembly dependency hierarchy |
-| TODO | [Deployment Diagram](https://github.com/SimonGeering/AdminAssistant/wiki/Architecture%3A-Deployment-Diagram) | UML Deployment Diagram - Showing how assemblies map to infrastructure | 
+| V1.0.0 | [Component Diagram](https://github.com/SimonGeering/AdminAssistant/wiki/Component-Diagram) | UML Component Diagram - Showing assembly dependency hierarchy |
+| TODO | [Deployment Diagram](https://github.com/SimonGeering/AdminAssistant/wiki/Deployment-Diagram) | UML Deployment Diagram - Showing how assemblies map to infrastructure | 
 
 ### Individual Modules
 
