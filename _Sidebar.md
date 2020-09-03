@@ -1,14 +1,14 @@
-- [Home](https://github.com/SimonGeering/AdminAssistant/wiki)
-- Architecture
+[Home](https://github.com/SimonGeering/AdminAssistant/wiki)
+Architecture
   - [[(TODO) Component Diagram|Architecture:-Component-Diagram]]
   - [[(TODO) Deployment Diagram|Architecture:-Deployment-Diagram]]
 
-- Misc Notes
+Misc Notes
   - [[(WIP) CLI Tools|CLI-Tools]]
 
 ***
 
-- Individual Modules
+Individual Modules
   - [[(TODO) Dashboard|Modules:-Dashboard]]
   - [[(WIP) Accounts|Modules:-Accounts]]
   - [[(TODO) Asset Register|Modules:-Asset-Register]]
