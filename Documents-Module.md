@@ -22,6 +22,9 @@ TODO
 # User Stories
 
 - [ ] [My Example User Story](#My-Example-User-Story) - See [Issue #xxx](https://github.com/SimonGeering/AdminAssistant/issues/xxx)
+- [ ] Create Document - See [Issue #98](https://github.com/SimonGeering/AdminAssistant/issues/98)
+- [ ] Get Document List - See [Issue #124](https://github.com/SimonGeering/AdminAssistant/issues/124)
+- [ ] Update Document - See [Issue #132](https://github.com/SimonGeering/AdminAssistant/issues/132)
 
 ## My Example User Story
 
