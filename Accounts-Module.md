@@ -20,7 +20,7 @@ TODO
 # User Stories
 
 - [x] [Pick a Bank Account Type](#Pick-a-Bank-Account-Type) - See [Issue #76](https://github.com/SimonGeering/AdminAssistant/issues/76)
-- [ ] [Create Bank Account](#Create-Bank-Account) - See [Issue #31](https://github.com/SimonGeering/AdminAssistant/issues/31)
+- [ ] Create Bank Account - See [Issue #31](https://github.com/SimonGeering/AdminAssistant/issues/31)
 - [ ] Create Bank - See [Issue #73](https://github.com/SimonGeering/AdminAssistant/issues/73)
 - [ ] Reconcile Bank Account - See [Issue #72](https://github.com/SimonGeering/AdminAssistant/issues/72)
 - [ ] Summary account - See [Issue #70](https://github.com/SimonGeering/AdminAssistant/issues/70)
