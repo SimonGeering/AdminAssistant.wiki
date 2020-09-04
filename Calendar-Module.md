@@ -20,6 +20,8 @@ TODO
 # User Stories
 
 - [ ] [My Example User Story](#My-Example-User-Story) - See [Issue #xxx](https://github.com/SimonGeering/AdminAssistant/issues/xxx)  
+- [ ] Create a scheduled Reminder - See [Issue #100](https://github.com/SimonGeering/AdminAssistant/issues/100)
+- [ ] Get Reminders List - See [Issue #129](https://github.com/SimonGeering/AdminAssistant/issues/129)
 
 ## My Example User Story
 
