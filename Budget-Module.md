@@ -20,6 +20,9 @@ TODO
 # User Stories
 
 - [ ] [My Example User Story](#My-Example-User-Story) - See [Issue #xxx](https://github.com/SimonGeering/AdminAssistant/issues/xxx)  
+- [ ] Create Budget - See [Issue #103](https://github.com/SimonGeering/AdminAssistant/issues/103)
+- [ ] Get Budget List - See [Issue #125](https://github.com/SimonGeering/AdminAssistant/issues/125)
+- [ ] Create Budget Category - See [Issue #102](https://github.com/SimonGeering/AdminAssistant/issues/102)
 
 ## My Example User Story
 
