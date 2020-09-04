@@ -50,4 +50,6 @@ TODO
 
 See <https://dbdiagram.io/d/5f52424c88d052352cb5fd4a>  
 
+[Full Size Image](https://raw.githubusercontent.com/wiki/SimonGeering/AdminAssistant/images/Accounts-Module/AccountsModule_EntityRelationshipDiagram_V1o0o0.png)
+
 [[/images/Accounts-Module/AccountsModule_EntityRelationshipDiagram_V1o0o0.png|Database Entity Relationship Diagram for the Admin Assistant Accounts Module]]
