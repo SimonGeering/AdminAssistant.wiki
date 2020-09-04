@@ -20,6 +20,8 @@ TODO
 # User Stories
 
 - [ ] [My Example User Story](#My-Example-User-Story) - See [Issue #xxx](https://github.com/SimonGeering/AdminAssistant/issues/xxx)  
+- [ ] Create a Contact - See [Issue #99](https://github.com/SimonGeering/AdminAssistant/issues/99)
+- [ ] Get Contact List - See [Issue #131](https://github.com/SimonGeering/AdminAssistant/issues/131)
 
 ## My Example User Story
 
