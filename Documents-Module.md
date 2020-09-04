@@ -44,10 +44,6 @@ TODO
 
 # Database Schema
 
-## Entity Relationship Diagram
+See <https://dbdiagram.io/d/5f52468088d052352cb5fdef>  
 
-TODO
-
-## Entity Relationship Model
-
-TODO
+[[/images/Documents-Module/DocumentsModule_EntityRelationshipDiagram_V1o0o0.png|Database Entity Relationship Diagram for the Admin Assistant Documents Module]]

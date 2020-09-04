@@ -5,9 +5,7 @@
 2. [User Stories](#User-Stories)(TODO)  
 3. [UI Design](#UI-Design)(TODO)  
   3.1 [Screen Mockups](#Screen-Mockups)(TODO)  
-4. [Database Schema](#Database-Schema)(TODO)  
-4.1 [Overview: Entity Relationship Diagram](#Entity-Relationship-Diagram)(TODO)  
-4.2 [Detailed: Entity Relationship Model](#Entity-Relationship-Model)(TODO)  
+4. [Database Schema](#Database-Schema)(WIP)  
 
 ***
 
@@ -44,10 +42,6 @@ TODO
 
 # Database Schema
 
-## Entity Relationship Diagram
+See <https://dbdiagram.io/d/5f5244d788d052352cb5fdab>  
 
-TODO
-
-## Entity Relationship Model
-
-TODO
+[[/images/Tasks-Module/TasksModule_EntityRelationshipDiagram_V1o0o0.png|Database Entity Relationship Diagram for the Admin Assistant Tasks Module]]

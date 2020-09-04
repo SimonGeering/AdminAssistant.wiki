@@ -5,22 +5,24 @@
 2. [User Stories](#User-Stories)(TODO)  
 3. [UI Design](#UI-Design)(TODO)  
   3.1 [Screen Mockups](#Screen-Mockups)(TODO)  
-4. [Database Schema](#Database-Schema)(TODO)  
-4.1 [Overview: Entity Relationship Diagram](#Entity-Relationship-Diagram)(TODO)  
-4.2 [Detailed: Entity Relationship Model](#Entity-Relationship-Model)(TODO)  
+4. [Database Schema](#Database-Schema)(WIP)  
 
 ***
 
 # Overview
+
 TODO
 
 ## Use Case Diagram
+
 TODO
 
 # User Stories
-- [ ] [My Example User Story](#My-Example-User-Story) - See [Issue #xxx](https://github.com/SimonGeering/AdminAssistant/issues/xxx)
+
+- [ ] [My Example User Story](#My-Example-User-Story) - See [Issue #xxx](https://github.com/SimonGeering/AdminAssistant/issues/xxx)  
 
 ## My Example User Story
+
 ``` Gherkin
 Feature: Feature name
 # As a <actor>
@@ -29,17 +31,17 @@ Feature: Feature name
 ```
 
 # UI Design
-a - [Example Screen Name](#Example-Screen-Name)
+
+a - [Example Screen Name](#Example-Screen-Name)  
 
 ## Screen Mockups
 
 ### Example Screen Name
+
 TODO
 
 # Database Schema
 
-## Entity Relationship Diagram
-TODO
+See <https://dbdiagram.io/d/5f52464488d052352cb5fde5>  
 
-## Entity Relationship Model
-TODO
+[[/images/Budget-Module/BudgetModule_EntityRelationshipDiagram_V1o0o0.png|Database Entity Relationship Diagram for the Admin Assistant Budget Module]]

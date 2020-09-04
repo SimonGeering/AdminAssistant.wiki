@@ -5,9 +5,7 @@
 2. [User Stories](#User-Stories)(TODO)  
 3. [UI Design](#UI-Design)(TODO)  
   3.1 [Screen Mockups](#Screen-Mockups)(TODO)  
-4. [Database Schema](#Database-Schema)(TODO)  
-4.1 [Overview: Entity Relationship Diagram](#Entity-Relationship-Diagram)(TODO)  
-4.2 [Detailed: Entity Relationship Model](#Entity-Relationship-Model)(TODO)  
+4. [Database Schema](#Database-Schema)(WIP)  
 
 ***
 
@@ -21,7 +19,7 @@ TODO
 
 # User Stories
 
-- [ ] [My Example User Story](#My-Example-User-Story) - See [Issue #xxx](https://github.com/SimonGeering/AdminAssistant/issues/xxx)
+- [ ] [My Example User Story](#My-Example-User-Story) - See [Issue #xxx](https://github.com/SimonGeering/AdminAssistant/issues/xxx)  
 
 ## My Example User Story
 
@@ -34,7 +32,7 @@ Feature: Feature name
 
 # UI Design
 
-a - [Example Screen Name](#Example-Screen-Name)
+a - [Example Screen Name](#Example-Screen-Name)  
 
 ## Screen Mockups
 
@@ -44,10 +42,6 @@ TODO
 
 # Database Schema
 
-## Entity Relationship Diagram
+See <https://dbdiagram.io/d/5f5243d788d052352cb5fd81>  
 
-TODO
-
-## Entity Relationship Model
-
-TODO
+[[/images/Calendar-Module/CalendarModule_EntityRelationshipDiagram_V1o0o0.png|Database Entity Relationship Diagram for the Admin Assistant Calendar Module]]

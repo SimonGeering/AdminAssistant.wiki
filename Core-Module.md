@@ -5,9 +5,7 @@
 2. [User Stories](#User-Stories)(TODO)  
 3. [UI Design](#UI-Design)(TODO)  
   3.1 [Screen Mockups](#Screen-Mockups)(TODO)  
-4. [Database Schema](#Database-Schema)(TODO)  
-4.1 [Overview: Entity Relationship Diagram](#Entity-Relationship-Diagram)(TODO)  
-4.2 [Detailed: Entity Relationship Model](#Entity-Relationship-Model)(TODO)  
+4. [Database Schema](#Database-Schema)(WIP)  
 
 ***
 
@@ -21,35 +19,15 @@ TODO
 
 # User Stories
 
-- [ ] [My Example User Story](#My-Example-User-Story) - See [Issue #xxx](https://github.com/SimonGeering/AdminAssistant/issues/xxx)
+- [x] [Support multiple currencies](#Support multiple currencies) - See [Issue #133](https://github.com/SimonGeering/AdminAssistant/issues/133)  
 
-
-
-*** 
-
-
-### Support multiple currencies
-
-- [x] [#133 Get Currency List](https://github.com/SimonGeering/AdminAssistant/issues/133)
+## Support multiple currencies
 
 ``` Gherkin
 Feature: Pick a currency
 # As a User
 # I want to pick a currency from a list of available supported currencies
 # So I can work with more than one currency
-```
-
-***
-
-
-
-## My Example User Story
-
-``` Gherkin
-Feature: Feature name
-# As a <actor>
-# I want to <functionality>
-# So I can <business benefit>
 ```
 
 # UI Design
@@ -64,13 +42,9 @@ TODO
 
 # Database Schema
 
-## Entity Relationship Diagram
+See <https://dbdiagram.io/d/5f5240d688d052352cb5fcf9>  
 
-TODO
-
-## Entity Relationship Model
-
-TODO
+[[/images/Core-Module/CoreModule_EntityRelationshipDiagram_V1o0o0.png|Database Entity Relationship Diagram for the Admin Assistant Core Module]]
 
 ***
 WIP Samples and other junk below here
