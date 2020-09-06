@@ -1,7 +1,7 @@
 **[Home](https://github.com/SimonGeering/AdminAssistant/wiki)**  
   
   [[Architecture|Architecture]]  
-
+  [[CLI Tools|Misc-CLI-Tools]] [WIP]  
 ***
 
 **Individual Modules**  
@@ -16,8 +16,3 @@
   [[Documents|Documents-Module]] [TODO]  
   [[Reports|Reports-Module]] [TODO]  
   [[Core|Core-Module]] [WIP]  
-
-***
-
-**Misc Notes**  
-    [[CLI Tools|Misc-CLI-Tools]] [WIP]  
