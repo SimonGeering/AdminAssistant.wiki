@@ -44,6 +44,7 @@ TODO
 
 # Database Schema
 
-See <https://dbdiagram.io/d/5f52445b88d052352cb5fd8f>  
+See <https://dbdiagram.io/d/5f52445b88d052352cb5fd8f> or click the thumbnail below:  
 
-[[/images/Contacts-Module/ContactsModule_EntityRelationshipDiagram_V1o0o0.png|Database Entity Relationship Diagram for the Admin Assistant Contacts Module]]
+[[[/images/Contacts-Module/ContactsModule_EntityRelationshipDiagram_V1o0o0.png|Database Entity Relationship Diagram for the Admin Assistant Contacts Module]]](https://raw.githubusercontent.com/wiki/SimonGeering/AdminAssistant/images/Contacts-Module/ContactsModule_EntityRelationshipDiagram_V1o0o0.png)
+_Fig 1. Database Entity Relationship Diagram for the Admin Assistant Contacts Module - (Click for larger size)_

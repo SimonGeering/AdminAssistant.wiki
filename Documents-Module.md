@@ -47,6 +47,7 @@ TODO
 
 # Database Schema
 
-See <https://dbdiagram.io/d/5f52468088d052352cb5fdef>  
+See <https://dbdiagram.io/d/5f52468088d052352cb5fdef> or click the thumbnail below:  
 
-[[/images/Documents-Module/DocumentsModule_EntityRelationshipDiagram_V1o0o0.png|Database Entity Relationship Diagram for the Admin Assistant Documents Module]]
+[[[/images/Documents-Module/DocumentsModule_EntityRelationshipDiagram_V1o0o0.png|Database Entity Relationship Diagram for the Admin Assistant Documents Module]]](https://raw.githubusercontent.com/wiki/SimonGeering/AdminAssistant/images/Documents-Module/DocumentsModule_EntityRelationshipDiagram_V1o0o0.png)
+_Fig 1. Database Entity Relationship Diagram for the Admin Assistant Documents Module - (Click for larger size)_  

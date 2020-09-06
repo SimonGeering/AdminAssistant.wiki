@@ -6,8 +6,6 @@
 3. [UI Design](#UI-Design)(TODO)  
   3.1 [Screen Mockups](#Screen-Mockups)(TODO)  
 4. [Database Schema](#Database-Schema)(TODO)  
-4.1 [Overview: Entity Relationship Diagram](#Entity-Relationship-Diagram)(TODO)  
-4.2 [Detailed: Entity Relationship Model](#Entity-Relationship-Model)(TODO)  
 
 ***
 
@@ -43,11 +41,5 @@ a - [Example Screen Name](#Example-Screen-Name)
 TODO
 
 # Database Schema
-
-## Entity Relationship Diagram
-
-TODO
-
-## Entity Relationship Model
 
 TODO
