@@ -1,18 +1,18 @@
 **[Home](https://github.com/SimonGeering/AdminAssistant/wiki)**  
   
-  [[Architecture|Architecture]]  
+  [[Architecture|Architecture]] [WIP]  
   [[CLI Tools|Misc-CLI-Tools]] [WIP]  
 ***
 
 **Individual Modules**  
   [[Dashboard|Dashboard-Module]] [TODO]  
   [[Accounts|Accounts-Module]] [WIP]  
-  [[Asset Register|Asset-Register-Module]] [TODO]  
-  [[Budget|Budget-Module]] [TODO]  
+  [[Asset Register|Asset-Register-Module]] [WIP]  
+  [[Budget|Budget-Module]] [WIP]  
   [[Mail|Mail-Module]] [TODO]  
-  [[Calendar|Calendar-Module]] [TODO]  
-  [[Contacts|Contacts-Module]] [TODO]  
-  [[Tasks|Tasks-Module]] [TODO]  
-  [[Documents|Documents-Module]] [TODO]  
+  [[Calendar|Calendar-Module]] [WIP]  
+  [[Contacts|Contacts-Module]] [WIP]  
+  [[Tasks|Tasks-Module]] [WIP]  
+  [[Documents|Documents-Module]] [WIP]  
   [[Reports|Reports-Module]] [TODO]  
   [[Core|Core-Module]] [WIP]  
