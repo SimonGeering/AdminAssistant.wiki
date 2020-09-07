@@ -31,6 +31,7 @@ TODO
 - [ ] Ability to backup files to another file store.
 - [ ] Track document date against each document, used to group by chronological year folder in the store and give the file name a sort order.
 - [ ] Watch a file location for new documents and prompt to import.
+  - [ ] Identify and categorise files based on original file name and extension, date and file content.
 
 ## My Example User Story
 
