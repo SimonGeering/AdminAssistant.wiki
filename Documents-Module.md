@@ -29,6 +29,7 @@ TODO
 - [ ] Identify statement date from bank statement PDF
 - [ ] Seperate company and personal file stores
 - [ ] Ability to backup files to another file store.
+- [ ] Track document date against each document, used to group by chronological year folder in the store and give the file name a sort order.
 
 ## My Example User Story
 
