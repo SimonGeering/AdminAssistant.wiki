@@ -30,6 +30,7 @@ TODO
 - [ ] Seperate company and personal file stores
 - [ ] Ability to backup files to another file store.
 - [ ] Track document date against each document, used to group by chronological year folder in the store and give the file name a sort order.
+- [ ] Watch a file location for new documents and prompt to import.
 
 ## My Example User Story
 
