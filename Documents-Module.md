@@ -26,7 +26,8 @@ TODO
 - [ ] Get Document List - See [Issue #124](https://github.com/SimonGeering/AdminAssistant/issues/124)
 - [ ] Update Document - See [Issue #132](https://github.com/SimonGeering/AdminAssistant/issues/132)
 - [ ] Tie a document to a Tax Year
-- [ ] Identify statement date form bank statement PDF
+- [ ] Identify statement date from bank statement PDF
+- [ ] Seperate company and personal file stores
 
 ## My Example User Story
 
