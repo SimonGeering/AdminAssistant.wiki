@@ -28,6 +28,7 @@ TODO
 - [ ] Tie a document to a Tax Year
 - [ ] Identify statement date from bank statement PDF
 - [ ] Seperate company and personal file stores
+- [ ] Ability to backup files to another file store.
 
 ## My Example User Story
 
