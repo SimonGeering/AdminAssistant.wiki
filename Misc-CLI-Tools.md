@@ -9,13 +9,13 @@ Assume starting from src folder.
 EF migrations are kept in DAL to allow adding other Apps in future with a common DB.
 
 ``` dos
-dotnet ef database update --context applicationdbcontext --project "./AdminAssistant.DAL/AdminAssistant.DAL.csproj" --startup-project "./AdminAssistant.Blazor/Server/AdminAssistant.Blazor.Server.csproj" --no-build
+dotnet ef database update --context applicationdbcontext --project "./AdminAssistant.Infra/AdminAssistant.Infra.csproj" --startup-project "./AdminAssistant.Blazor/Server/AdminAssistant.Blazor.Server.csproj" --no-build
 
-dotnet ef migrations add Initial --context applicationdbcontext --project "./AdminAssistant.DAL/AdminAssistant.DAL.csproj" --startup-project "./AdminAssistant.Blazor/Server/AdminAssistant.Blazor.Server.csproj" --output-dir "./EntityFramework/Migrations" --no-build
+dotnet ef migrations add Initial --context applicationdbcontext --project "./AdminAssistant.Infra/AdminAssistant.Infra.csproj" --startup-project "./AdminAssistant.Blazor/Server/AdminAssistant.Blazor.Server.csproj" --output-dir "./EntityFramework/Migrations" --no-build
 
-dotnet ef migrations list --context applicationdbcontext --project "./AdminAssistant.DAL/AdminAssistant.DAL.csproj" --startup-project "./AdminAssistant.Blazor/Server/AdminAssistant.Blazor.Server.csproj" --no-build
+dotnet ef migrations list --context applicationdbcontext --project "./AdminAssistant.Infra/AdminAssistant.Infra.csproj" --startup-project "./AdminAssistant.Blazor/Server/AdminAssistant.Blazor.Server.csproj" --no-build
 
-dotnet ef migrations remove --context applicationdbcontext --project "./AdminAssistant.DAL/AdminAssistant.DAL.csproj" --startup-project "./AdminAssistant.Blazor/Server/AdminAssistant.Blazor.Server.csproj" --no-build
+dotnet ef migrations remove --context applicationdbcontext --project "./AdminAssistant.Infra/AdminAssistant.Infra.csproj" --startup-project "./AdminAssistant.Blazor/Server/AdminAssistant.Blazor.Server.csproj" --no-build
 ```
 
 ## Install Global tools
