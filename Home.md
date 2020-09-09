@@ -28,6 +28,14 @@ Details the various aspects of the application architecture.
 | V1.0.0 | [Component Diagram](https://github.com/SimonGeering/AdminAssistant/wiki/Architecture) | UML Component Diagram - Showing assembly dependency hierarchy |
 | TODO | [Deployment Diagram](https://github.com/SimonGeering/AdminAssistant/wiki/Architecture) | UML Deployment Diagram - Showing how assemblies map to infrastructure |
 
+### Misc Notes
+
+All other miscellaneous notes that don't belong in the other sections.
+  
+| Status | Page    | Description |
+| ------ | ------------ | ----------- |
+| WIP    | [CLI Tools](https://github.com/SimonGeering/AdminAssistant/wiki/Misc-CLI-Tools) | Notes on the use of various CLI tool commands |
+
 ### Individual Modules
 
 Detailed documentation on the individual modules of the system.  
@@ -57,11 +65,3 @@ Each page includes:
 | WIP    | [Documents](https://github.com/SimonGeering/AdminAssistant/wiki/Documents-Module) | (TODO: Add Description) |
 | TODO   | [Reports](https://github.com/SimonGeering/AdminAssistant/wiki/Reports-Module) | (TODO: Add Description) |
 | WIP    | [Core](https://github.com/SimonGeering/AdminAssistant/wiki/Core-Module) | Helper module used by all other modules. |
-
-### Misc Notes
-
-All other miscellaneous notes that don't belong in the above sections.
-  
-| Status | Page    | Description |
-| ------ | ------------ | ----------- |
-| WIP    | [CLI Tools](https://github.com/SimonGeering/AdminAssistant/wiki/Misc-CLI-Tools) | Notes on the use of various CLI tool commands |
