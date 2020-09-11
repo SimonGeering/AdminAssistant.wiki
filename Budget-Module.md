@@ -19,10 +19,32 @@ TODO
 
 # User Stories
 
-- [ ] [My Example User Story](#My-Example-User-Story) - See [Issue #xxx](https://github.com/SimonGeering/AdminAssistant/issues/xxx)  
-- [ ] Create Budget - See [Issue #103](https://github.com/SimonGeering/AdminAssistant/issues/103)
-- [ ] Get Budget List - See [Issue #125](https://github.com/SimonGeering/AdminAssistant/issues/125)
-- [ ] Create Budget Category - See [Issue #102](https://github.com/SimonGeering/AdminAssistant/issues/102)
+- [ ] Manage Budgets
+  - [ ] Create Budget - See [Issue #103](https://github.com/SimonGeering/AdminAssistant/issues/103)
+  - [ ] Update Budget - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
+  - [ ] Soft Delete Budget - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
+  - [ ] Get Budget By Id - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
+  - [ ] Get Budget List - See [Issue #125](https://github.com/SimonGeering/AdminAssistant/issues/125)
+  - [ ] Delete Budget (Admin) - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
+
+- [ ] Manage Budget Entries
+  - [ ] Create Budget Entry - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
+  - [ ] Update Budget Entry - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
+  - [ ] Soft Delete Budget Entry - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
+  - [ ] Get Budget Entry By Id - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
+  - [ ] Get Budget Entry List By Budget Id - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
+  - [ ] Delete Budget Entry (Admin) - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
+
+The budget category is a category assigned to a budget entry that is then used to associate an Account Transaction to a budget entry.
+
+- [ ] Manage Budget Categories
+  - [ ] Get Budget Category By ID - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
+  - [ ] Get Budget Category List - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
+  - [ ] Create a Budget Category - See [Issue #102](https://github.com/SimonGeering/AdminAssistant/issues/102)
+  - [ ] Update a Budget Category - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
+  - [ ] Soft Delete Budget Entry - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
+  - [ ] Mark Budget Entry as Depricated - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
+  - [ ] Delete Budget Category (Admin) - See [Issue #](https://github.com/SimonGeering/AdminAssistant/issues/)
 
 ## My Example User Story
 
