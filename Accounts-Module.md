@@ -19,13 +19,20 @@ TODO
 
 # User Stories
 
-- [x] [Pick a Bank Account Type](#Pick-a-Bank-Account-Type) - See [Issue #76](https://github.com/SimonGeering/AdminAssistant/issues/76)
-- [ ] Create Bank Account - See [Issue #31](https://github.com/SimonGeering/AdminAssistant/issues/31)
-- [ ] Create Bank - See [Issue #73](https://github.com/SimonGeering/AdminAssistant/issues/73)
-- [ ] Reconcile Bank Account - See [Issue #72](https://github.com/SimonGeering/AdminAssistant/issues/72)
-- [ ] Summary account - See [Issue #70](https://github.com/SimonGeering/AdminAssistant/issues/70)
-- [ ] Create Bank Account Transaction - See [Issue #71](https://github.com/SimonGeering/AdminAssistant/issues/71)
-- [ ] Get Account Transactions List - See [Issue #97](https://github.com/SimonGeering/AdminAssistant/issues/97)
+- [ ] Manage Banks
+  - [ ] Create Bank - See [Issue #73](https://github.com/SimonGeering/AdminAssistant/issues/73)
+
+- [ ] Manage Bank Account Types
+
+- [ ] Manage Bank Accounts
+  - [x] [Pick a Bank Account Type](#Pick-a-Bank-Account-Type) - See [Issue #76](https://github.com/SimonGeering/AdminAssistant/issues/76)
+  - [ ] Create Bank Account - See [Issue #31](https://github.com/SimonGeering/AdminAssistant/issues/31)
+  - [ ] Reconcile Bank Account - See [Issue #72](https://github.com/SimonGeering/AdminAssistant/issues/72)
+  - [ ] Summary account - See [Issue #70](https://github.com/SimonGeering/AdminAssistant/issues/70)
+
+- [ ] Manage Bank Account Transactions
+  - [ ] Create Bank Account Transaction - See [Issue #71](https://github.com/SimonGeering/AdminAssistant/issues/71)
+  - [ ] Get Account Transactions List - See [Issue #97](https://github.com/SimonGeering/AdminAssistant/issues/97)
 
 ## Pick a Bank Account Type
 
