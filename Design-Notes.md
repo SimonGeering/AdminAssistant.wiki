@@ -1,6 +1,8 @@
 # Overview
 
-This document is intended to act as an aid-memoir for the reasoning behind design decisions made during the development of the system.
+This document is intended to act as an aid-memoir for the reasoning behind design decisions made during the development of the system.  
+
+The decisions noted may or may not be related and maybe at different levels of scope and granularity to one another. The key point is that the thought process and reasoning are being captured somewhere.
 
 ## List of decisions
 
