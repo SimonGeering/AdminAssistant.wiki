@@ -1,7 +1,7 @@
 **[Home](https://github.com/SimonGeering/AdminAssistant/wiki)**  
   
   [[Architecture|Architecture]] [WIP]  
-  [[Design Decisions|Design-Notes]]
+  [[Design Decisions|Design-Notes]]  
   [[CLI Tools|Misc-CLI-Tools]] [WIP]  
 ***
 
