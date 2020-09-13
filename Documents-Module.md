@@ -21,16 +21,20 @@ TODO
 
 # User Stories
 
-- [ ] [My Example User Story](#My-Example-User-Story) - See [Issue #xxx](https://github.com/SimonGeering/AdminAssistant/issues/xxx)
-- [ ] Create Document - See [Issue #98](https://github.com/SimonGeering/AdminAssistant/issues/98)
-- [ ] Get Document List - See [Issue #124](https://github.com/SimonGeering/AdminAssistant/issues/124)
-- [ ] Update Document - See [Issue #132](https://github.com/SimonGeering/AdminAssistant/issues/132)
-- [ ] Tie a document to a Tax Year
-- [ ] Identify statement date from bank statement PDF
-- [ ] Seperate company and personal file stores
-- [ ] Ability to backup files to another file store.
-- [ ] Track document date against each document, used to group by chronological year folder in the store and give the file name a sort order.
-- [ ] Watch a file location for new documents and prompt to import.
+- [ ] Manage Documents
+  - [ ] Create Document - See [Issue #98](https://github.com/SimonGeering/AdminAssistant/issues/98)
+  - [ ] Get Document List - See [Issue #124](https://github.com/SimonGeering/AdminAssistant/issues/124)
+  - [ ] Update Document - See [Issue #132](https://github.com/SimonGeering/AdminAssistant/issues/132)
+  - [ ] Seperate company and personal file stores
+  - [ ] Ability to backup files to another file store.
+  - [ ] Track document date against each document, used to group by chronological year folder in the store and give the file name a sort order.
+
+- [ ] Document Integration
+  - [ ] Tie a document to a Tax Year
+  - [ ] Identify statement date from bank statement PDF
+
+- [ ] Import Documents
+  - [ ] Watch a file location for new documents and prompt to import.
   - [ ] Identify and categorise files based on original file name and extension, date and file content.
 
 ## My Example User Story
