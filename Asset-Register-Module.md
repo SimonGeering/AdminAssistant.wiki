@@ -19,10 +19,8 @@ TODO
 
 # User Stories
 
-- [ ] Manage Asset Lists
-  - [ ] Get Asset List - See [Issue #128](https://github.com/SimonGeering/AdminAssistant/issues/128)
-
-- [ ] Manage Assets with an Asset List
+- [ ] Manage Assets
+  - [ ] Get list of Assets - See [Issue #128](https://github.com/SimonGeering/AdminAssistant/issues/128)
   - [ ] Create Asset - See [Issue #101](https://github.com/SimonGeering/AdminAssistant/issues/101)
 
 ## My Example User Story
