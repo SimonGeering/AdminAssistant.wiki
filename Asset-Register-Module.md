@@ -19,9 +19,11 @@ TODO
 
 # User Stories
 
-- [ ] [My Example User Story](#My-Example-User-Story) - See [Issue #xxx](https://github.com/SimonGeering/AdminAssistant/issues/xxx)  
-- [ ] Get Asset List - See [Issue #128](https://github.com/SimonGeering/AdminAssistant/issues/128)
-- [ ] Create Asset - See [Issue #101](https://github.com/SimonGeering/AdminAssistant/issues/101)
+- [ ] Manage Asset Lists
+  - [ ] Get Asset List - See [Issue #128](https://github.com/SimonGeering/AdminAssistant/issues/128)
+
+- [ ] Manage Assets with an Asset List
+  - [ ] Create Asset - See [Issue #101](https://github.com/SimonGeering/AdminAssistant/issues/101)
 
 ## My Example User Story
 
