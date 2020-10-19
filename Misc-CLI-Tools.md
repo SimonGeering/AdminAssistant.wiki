@@ -23,6 +23,6 @@ dotnet ef migrations remove --context applicationdbcontext --project "./AdminAss
 ``` dos
 dotnet tool list --global
 dotnet tool uninstall --global dotnet-ef
-dotnet tool install dotnet-ef --global --version 5.0.0-rc.1.20451.13 --interactive
-dotnet tool update --global dotnet-ef --version 5.0.0-rc.1.20451.13 
+dotnet tool install dotnet-ef --global --version 5.0.0-rc.2.20475.6 --interactive
+dotnet tool update --global dotnet-ef --version 5.0.0-rc.2.20475.6
 ```
