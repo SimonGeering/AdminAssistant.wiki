@@ -1,13 +1,13 @@
 1. [Overview](#overview)(TODO)  
 2. [WIKI Contents](#WIKI-Contents)  
 3. [Component Dependency Diagram](#Component-Dependency-Diagram)
-4. [Architecture Decision Cards](#Architecture-Decision-Cards)
+4. [Architecture Decision Records](#Architecture-Decision-Records)
 
 ***
 
 ## Overview
 
-_TODO: Add a brief overview of describing the application architecture here._
+_TODO: Add a brief overview describing the application architecture here._
 
 ## System Architecture Diagram
 
@@ -24,12 +24,12 @@ The following diagram shows the relationships between the various components of 
 [[[/images/Architecture/Component-Diagram_V1o0o0.png|Admin Assistant UML Component Diagram]]](https://raw.githubusercontent.com/wiki/SimonGeering/AdminAssistant/images/Architecture/Component-Diagram_V1o0o0.png)  
 _Fig 2. UML Component Diagram for the Admin Assistant Application - (Click for larger size)_
 
-## Architecture Decision Cards
+## Architecture Decision Records
 
-TODO: Expand this per the template, for now, just notes on decision making. 
+TODO: Expand this per [the template](https://ardalis.com/getting-started-with-architecture-decision-records), for now, just notes on decision making. 
 
 ### Simplify Navigation to be hardcoded.
 - Current navigation uses data binding to track navigation location - which module is loaded and the mode the app is in.
   This is causing overly complex and is preventing rapid UI prototyping. MVVM is appropriate for the entity edit screens and detail pages but the cost-benefit does not stack up for roop page and navigation mechanics. 
-- Intent is to remove data bound navigation and hard code the fixed set of routes for the given screens using URL navigation. 
+- Intent is to remove data-bound navigation and hard code the fixed set of routes for the given screens using URL navigation. 
   If state tracking is needed then navigation route change event handling can be used later.
