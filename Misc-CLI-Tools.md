@@ -28,3 +28,11 @@ dotnet tool uninstall --global dotnet-ef
 dotnet tool install dotnet-ef --global --version 5.0.0-rc.2.20475.6 --interactive
 dotnet tool update --global dotnet-ef --version 5.0.0-rc.2.20475.6
 ```
+
+## Testing Commands
+
+Run unit tests with a file watcher; assumes the shell is in `/src/AdminAssistant.Test/`
+
+``` dos
+dotnet watch test --filter "Category=Unit" --nologo --no-restore
+```
